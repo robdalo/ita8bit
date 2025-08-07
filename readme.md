@@ -31,10 +31,11 @@ This is a very basic 8 bit computer emulator with a MISC architecture. MISC mean
 ## Machine specification
 
 The default specification for the emulator is configured as follows.
-    - CPU Clock Speed: 4 hz = 4 cycles per second
-    - CPU Register Size: 8 bit
-    - Flash Memory Size: 128 bytes
-    - Random Access Memory Size: 256 bytes 
+
+- CPU Clock Speed: 4 hz = 4 cycles per second
+- CPU Register Size: 8 bit
+- Flash Memory Size: 128 bytes
+- Random Access Memory Size: 256 bytes 
 
 ## Instructions
 
@@ -63,34 +64,34 @@ The default specification for the emulator is configured as follows.
 
 ## Registers
 
-    - IP (instruction pointer)
-        - The memory address of the next instruction to be executed by the CPU.
-    - IR (instruction register)
-        - The op code and operand mode status flags of the next instruction.
-            - 0000xxxx (lower digits represent op code)
-            - yyyy0000 (upper digits represent operand conditions)
-                - 00010000 (operand 1 is register)
-                - 00100000 (operand 2 is register)
-                - 01000000 (operand 1 is memory address)
-                - 10000000 (operand 2 is memory address)
-    - O1 (operand 1 register)
-        - The first operand of the instruction in the instruction register.
-    - O2 (operand2 register)
-        - The second operand of the instruction in the instruction register.
-    - AR (accumulator register)
-        - The result of arithmetic operations such as add, sub, mul and div.
-    - CR (condition register)
-        - The status of operations including arithmetic, comparisons and jumps.
-            - 00000001 (jump operation executed)
-            - 00000010 (compare operation result was equal)
-            - 00000100 (compare operation result was less than)
-            - 00001000 (compare operation result was greater than)
-            - 00010000 (arithmetic operation resulted in carry)
-            - 00100000 (arithmetic operation resulted in overflow)
-    - R1 (general purpose register 1)
-        - General purpose register for use when writing programs.
-    - R2 (general purpose register 2)
-        - General purpose register for use when writing programs.
+- IP (instruction pointer)
+    - The memory address of the next instruction to be executed by the CPU.
+- IR (instruction register)
+    - The op code and operand mode status flags of the next instruction.
+        - 0000xxxx (lower digits represent op code)
+        - yyyy0000 (upper digits represent operand conditions)
+            - 00010000 (operand 1 is register)
+            - 00100000 (operand 2 is register)
+            - 01000000 (operand 1 is memory address)
+            - 10000000 (operand 2 is memory address)
+- O1 (operand 1 register)
+    - The first operand of the instruction in the instruction register.
+- O2 (operand2 register)
+    - The second operand of the instruction in the instruction register.
+- AR (accumulator register)
+    - The result of arithmetic operations such as add, sub, mul and div.
+- CR (condition register)
+    - The status of operations including arithmetic, comparisons and jumps.
+        - 00000001 (jump operation executed)
+        - 00000010 (compare operation result was equal)
+        - 00000100 (compare operation result was less than)
+        - 00001000 (compare operation result was greater than)
+        - 00010000 (arithmetic operation resulted in carry)
+        - 00100000 (arithmetic operation resulted in overflow)
+- R1 (general purpose register 1)
+    - General purpose register for use when writing programs.
+- R2 (general purpose register 2)
+    - General purpose register for use when writing programs.
 
 ## Sample
 
