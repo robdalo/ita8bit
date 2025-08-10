@@ -6,10 +6,11 @@
 
 #include "alu.h"
 #include "assembler.h"
+#include "cpu_register.h"
 #include "cpu_settings.h"
 #include "flash.h"
 #include "memory.h"
-#include "register.h"
+
 
 using namespace std;
 

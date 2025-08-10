@@ -5,7 +5,7 @@
 #include <iostream>
 #include <string>
 
-#include "../cpu.h"
+#include "cpu.h"
 
 using namespace std;
 

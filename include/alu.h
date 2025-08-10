@@ -3,7 +3,7 @@
 
 #include <bitset>
 
-#include "register.h"
+#include "cpu_register.h"
 #include "settings.h"
 
 using namespace std;

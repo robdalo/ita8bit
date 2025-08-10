@@ -1,4 +1,4 @@
-#include "register.h"
+#include "cpu_register.h"
 
 void cpu_register::Clear(bitset<CPU_REG_SIZE> value) {
     _value &= ~value;

@@ -76,7 +76,7 @@ The default specification for the emulator is configured as follows.
             - 10000000 (operand 2 is memory address)
 - O1 (operand 1 register)
     - The first operand of the instruction in the instruction register.
-- O2 (operand2 register)
+- O2 (operand 2 register)
     - The second operand of the instruction in the instruction register.
 - AR (accumulator register)
     - The result of arithmetic operations such as add, sub, mul and div.
